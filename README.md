@@ -2,8 +2,8 @@
 I'm a Computer Engineering student passionate about embedded systems and hardware-software integration.
 
 ## Projects
-- 🔹 [Arduino LED Control](link) – Blink LED using Arduino and C++
-- 🔹 [Raspberry Pi Sense HAT LED Display](link) – Display text on LED sensehat using Python
+- 🔹 [Arduino LED Control](https://github.com/rachelmwa/Arduino-Blink-Light.git) – Blink LED using Arduino and C++
+- 🔹 [Raspberry Pi Sense HAT LED Display](https://github.com/rachelmwa/Raspberry-SenseHat-LED.git) – Display text on LED sensehat using Python
 
 ## Skills
 - C/C++, Python
