@@ -1,12 +1,12 @@
 ## Hello, I'm Rachael Mwaniki👋
-I'm a Computer Engineering student passionate about embedded systems and hardware-software integration.
+I am a Computer Engineering student passionate about embedded systems, hardware/software integration, and AI.
 
 ## Projects
 - 🔹 [Arduino LED Control](https://github.com/rachelmwa/Arduino-Blink-Light.git) – Blink LED using Arduino and C++
 - 🔹 [Raspberry Pi Sense HAT LED Display](https://github.com/rachelmwa/Raspberry-SenseHat-LED.git) – Display text on LED sensehat using Python
 
 ## Skills
-- C/C++, Python
+- Python
 - Arduino, Raspberry Pi
 - Git & GitHub
 
@@ -14,7 +14,7 @@ I'm a Computer Engineering student passionate about embedded systems and hardwar
 - Email: rechealkp9@gmail.com
 
 ## Current work
-- I am currently working on using the Arduino microconstroller and IDE to program a motion buzzer system
+- I am currently working on using the Arduino and Raspberry Pi microcontrollers to develop a temperature monitor using a sensor to read data and display accurate temperatures and measurements.
 
 <!--
 **rachelmwa/rachelmwa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
